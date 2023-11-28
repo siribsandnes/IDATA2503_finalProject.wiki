@@ -54,17 +54,34 @@ I finished the wireframes for the app. Also set up GitHub to document progress.
 * Made it so a user can log out
 * Started creating tabs bar
 
-# Week 47
+# Week 48
 
 ## Meeting 5
-> **Date:** 09.11.2023
+> **Date:** 27.11.2023
 > **Time:** 13:00
 > **In attendance:** Siri
 
 ### Agenda: 
-* 
+* Do as much as possible on the app.
 
 ### Progress: 
+* Created new workout screen
+* Created new exercise dialog in the new workout screen
+
+## Meeting 6
+> **Date:** 28.11.2023
+> **Time:** 09:00
+> **In attendance:** Siri
+
+### Agenda: 
+* Do as much as possible on the app.
+
+### Progress: 
+* 
+*
+
+
+
 
 
 
