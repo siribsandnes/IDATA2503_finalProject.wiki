@@ -99,6 +99,10 @@ I finished the wireframes for the app. Also set up GitHub to document progress.
 * Finish exercise card widget.
 
 ### Progress: 
+* Made the dialog widget for adding a new exercise.
+* Made it so that the new exercises created are saved in DB.
+* Loaded exercises from database.
+
 
 
 
