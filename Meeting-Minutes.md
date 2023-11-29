@@ -74,11 +74,35 @@ I finished the wireframes for the app. Also set up GitHub to document progress.
 > **In attendance:** Siri
 
 ### Agenda: 
-* Do as much as possible on the app.
+* Figure out how to store the "connected" data with json in realtime database
+* Try uploading a workout to the database.
 
 ### Progress: 
-* 
-*
+* I was able to figure out how I wanted to store the data and I tested it out.
+* I store a workout object, which contains a list of exercises, which again contains a list of sets.
+
+
+## Meeting 7
+> **Date:** 29.11.2023
+> **Time:** 12:00
+> **In attendance:** Siri
+
+### Agenda: 
+* Try to finish as much as possible today.
+* Load exercise from database
+* Create new workout and post it to database.
+* Load workouts from database.
+* Finish workout history page.
+* Finish landing page
+* Finish new workout page.
+* Finish workout card widget.
+* Finish exercise card widget.
+
+### Progress: 
+
+
+
+
 
 
 
