@@ -102,7 +102,14 @@ I finished the wireframes for the app. Also set up GitHub to document progress.
 * Made the dialog widget for adding a new exercise.
 * Made it so that the new exercises created are saved in DB.
 * Loaded exercises from database.
-
+* Made the "new workout" screen.
+* Fixed backend on new workout, you can now save a workout to the firebase realtime DB.
+* Added future builder to load workout and profile from DB.
+* Created the Recent workouts widget
+* Created the objects for the workout history listing
+* Finished workout history screen
+*
+*
 
 
 
