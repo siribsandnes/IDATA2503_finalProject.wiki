@@ -108,8 +108,29 @@ I finished the wireframes for the app. Also set up GitHub to document progress.
 * Created the Recent workouts widget
 * Created the objects for the workout history listing
 * Finished workout history screen
-*
-*
+
+
+## Meeting 8
+> **Date:** 02.12.2023
+> **Time:** 12:00
+> **In attendance:** Siri
+
+### Agenda: 
+* Finish the app
+* Fix documentation
+* Document the code with comments
+
+### Progress: 
+* Made a timer for the workout
+* Fixed the searcher bug 
+* Created profile page
+* Created backend for profile page to edit the user data. (Some problems here with saving the data before the user has confirmed the email)
+* Made placeholder texts for when no workouts
+* Fixed bug in scroll in workout history
+* Made functionality for calculating workouts per week.
+* Added workouts per week widget to the home screen.
+* Updated the homescreen to load data from database. Previously the home screen was not updated when a new workout was added, now it is updated and the newly added workout is shown on the screen.
+
 
 
 
