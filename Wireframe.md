@@ -4,7 +4,7 @@ Link to wireframe: https://www.figma.com/file/y23khjj9fU14L5omj2pmno/MOBILE-APPL
 
 ![image](https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/1d42dcd4-7387-4433-8526-41b28d7011e6)
 
-##Sign Up
+## Sign Up
 
 ![image](https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/6735a659-c69d-49f7-adf2-d3aa02e4843e)
 
@@ -14,7 +14,7 @@ Link to wireframe: https://www.figma.com/file/y23khjj9fU14L5omj2pmno/MOBILE-APPL
 ![image](https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/4cf9582e-4935-49de-9795-a43b264cbfd9)
 
 
-##Drawer
+## Drawer
 
 ![image](https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/116f000e-4777-4260-a2fb-a13c6d1dc3af)
 
@@ -25,7 +25,7 @@ Link to wireframe: https://www.figma.com/file/y23khjj9fU14L5omj2pmno/MOBILE-APPL
 ![image](https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/f901bda7-6d57-4fbb-be72-3f3a7dee3268)
 
 
-##Workout History
+## Workout History
 
 ![image](https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/63bfcdd7-91ba-489e-9c00-f1741b11f439)
 
