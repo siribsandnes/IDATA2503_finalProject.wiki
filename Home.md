@@ -2,5 +2,9 @@
 This is the wiki page for the project in mobile applications. This will be used for documentation of the project and other resources.
  
 # Table of contents
-1. [Meeting minute](https://github.com/siribsandnes/IDATA2503_finalProject/wiki/Meeting-Minutes)
-2. 
+1. [Home]https://github.com/siribsandnes/IDATA2503_finalProject/wiki
+2. [App Structure](https://github.com/siribsandnes/IDATA2503_finalProject/wiki/App-Structure)
+3. [Class Diagram](https://github.com/siribsandnes/IDATA2503_finalProject/wiki/Class-Diagram)
+4. [Decription](https://github.com/siribsandnes/IDATA2503_finalProject/wiki/Description)
+5. [Meeting minute](https://github.com/siribsandnes/IDATA2503_finalProject/wiki/Meeting-Minutes)
+6. [Research](https://github.com/siribsandnes/IDATA2503_finalProject/wiki/Research)
