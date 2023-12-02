@@ -11,3 +11,17 @@
 
 ## Screen display
 <img width="193" alt="Skjermbilde 2023-12-02 kl  23 53 39" src="https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/9a957c97-f4c5-49b2-8d32-5e5cc51fdc92">
+
+## Main
+
+<img width="193" alt="Skjermbilde 2023-12-02 kl  23 54 14" src="https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/41c2b74a-25f0-48c3-b047-814e75d4b380">
+
+#Layers
+
+## UI Layer
+
+## Data layer
+
+## Business layer
+
+
