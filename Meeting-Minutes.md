@@ -11,7 +11,7 @@
 ### Progress: 
 I started working on the app and developed the first wireframes for login and landning page.
 
-##Week 46
+# Week 46
 
 ## Meeting 2
 > **Date:** 15.11.2023
