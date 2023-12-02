@@ -1,4 +1,4 @@
-#The structure of the app
+# The structure of the app
 
 ## Models
 <img width="193" alt="Skjermbilde 2023-12-02 kl  23 52 03" src="https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/9ecdc8a6-cc8d-4f04-8874-57ca2f839a9d">
@@ -16,7 +16,7 @@
 
 <img width="193" alt="Skjermbilde 2023-12-02 kl  23 54 14" src="https://github.com/siribsandnes/IDATA2503_finalProject/assets/98953954/41c2b74a-25f0-48c3-b047-814e75d4b380">
 
-#Layers
+# Layers
 
 ## UI Layer
 
